@@ -1,0 +1,16 @@
+{
+  "name": "yoraito",
+  "owner": {
+    "name": "Yoraito",
+    "url": "https://yoraito.ai"
+  },
+  "plugins": [
+    {
+      "name": "yoraito",
+      "source": "./",
+      "description": "Yoraito finance tools on this computer: model diff, sync, reporting, tax, recon, cap table and expenses.",
+      "version": "0.4.2"
+    }
+  ],
+  "description": "Local Yoraito finance tools for Gemini CLI and Claude Code: model diff, sync, reporting, tax, recon, cap table and expenses."
+}
