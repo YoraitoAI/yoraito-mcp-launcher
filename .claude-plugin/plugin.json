@@ -1,6 +1,6 @@
 {
   "name": "yoraito",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Yoraito finance tools on this computer: model diff, sync, reporting, tax, recon, cap table and expenses.",
   "author": {
     "name": "Yoraito",
@@ -9,5 +9,11 @@
   "homepage": "https://yoraito.ai/labs",
   "repository": "https://github.com/YoraitoAI/yoraito-mcp-launcher",
   "license": "AGPL-3.0-only",
-  "keywords": ["finance", "accounting", "close", "reconciliation", "mcp"]
+  "keywords": [
+    "finance",
+    "accounting",
+    "close",
+    "reconciliation",
+    "mcp"
+  ]
 }

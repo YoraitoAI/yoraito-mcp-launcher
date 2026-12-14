@@ -1,11 +1,13 @@
 {
   "name": "yoraito",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Yoraito finance tools on this computer: model diff, sync, reporting, tax, recon, cap table and expenses.",
   "mcpServers": {
     "yoraito": {
       "command": "node",
-      "args": ["${extensionPath}/launcher.mjs"]
+      "args": [
+        "${extensionPath}/launcher.mjs"
+      ]
     }
   },
   "contextFileName": "GEMINI.md"
