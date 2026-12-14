@@ -58,7 +58,8 @@ async function ensureServer() {
     fail(`checksum mismatch: got ${digest}, expected ${bundle.sha256}`);
   }
 
-  const archive = path.join(os.tmpdir(), `yoraito-suite-${VERSION}.mcpb`);
+  // A .mcpb is a zip. Windows PowerShell's Expand-Archive refuses any other extension, so save it as .zip.
+  const archive = path.join(os.tmpdir(), `yoraito-suite-${VERSION}.zip`);
   const staging = path.join(os.tmpdir(), `yoraito-suite-${VERSION}-${process.pid}`);
   await writeFile(archive, bytes);
   await rm(staging, { recursive: true, force: true });
